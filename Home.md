@@ -1,4 +1,4 @@
-Welcome to the furry-meme wiki!
+# Welcome to the furry-meme wiki!
 
 
 ### integration usage
